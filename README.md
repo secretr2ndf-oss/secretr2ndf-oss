@@ -2,9 +2,9 @@
 
 I'm **Muhamad Randyfa Akbar Maulana**, an Information Systems student and Lab Assistant at Institut Teknologi Adhi Tama Surabaya (ITATS). I am currently learning programming and building practical foundations in web development and relational databases.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://secretr2ndf-oss.github.io/portofolio/) [![Email](https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:secretrandyfa@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-24292F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/am.rndyf0)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://secretr2ndf-oss.github.io/portofolio/) [![Certificates](https://img.shields.io/badge/Certificates-24292F?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/17pnY5bdvpko3zLSOG3YNEsl1tc2UjeRv?usp=drive_link) [![Email](https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:secretrandyfa@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-24292F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/am.rndyf0)
 
-> Looking for my full CV, certifications, and work history for hiring or collaboration? Visit [secretr2ndf-oss.github.io/portofolio](https://secretr2ndf-oss.github.io/portofolio/).
+> Looking for my full CV, [certificates](https://drive.google.com/drive/folders/17pnY5bdvpko3zLSOG3YNEsl1tc2UjeRv?usp=drive_link), and work history for hiring or collaboration? Visit [secretr2ndf-oss.github.io/portofolio](https://secretr2ndf-oss.github.io/portofolio/).
 
 ## Learning Programming & Lab Work
 
